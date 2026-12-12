@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b6e74">
+<meta name="description" content="Nama Travel: pendamping outdoor learning dan rekreasi sekolah, dengan pendamping rombongan, konsumsi, P3K, dan dokumentasi foto serta video.">
+<title>Nama Travel · Outdoor learning dan rekreasi sekolah</title>
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<!--vendor:start-->
+<link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="vendor/font/400.css">
+<link rel="stylesheet" href="vendor/font/600.css">
+<link rel="stylesheet" href="vendor/font/800.css">
+<!--vendor:end-->
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="appbar" id="appbar">
+    <a class="brand" href="#beranda" aria-label="Nama Travel, ke beranda">
+      <img src="img/logo.svg" alt="" width="34" height="34" id="logo">
+      <span class="brand-text"><span id="barTitle">Nama Travel</span><small>Tour, travel dan outdoor learning</small></span>
+    </a>
+    <a class="bar-btn" href="#kontak"><i class="bi bi-telephone"></i><span>Hubungi</span></a>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <p class="loading" id="loading">Memuat…</p>
+  </main>
+
+  <a class="wa-float" id="waFloat" href="#kontak" aria-label="Chat WhatsApp"><i class="bi bi-whatsapp"></i></a>
+
+  <nav class="tabbar" aria-label="Menu utama">
+    <a href="#beranda" data-tab="beranda"><i class="bi bi-house-door"></i><span>Beranda</span></a>
+    <a href="#paket" data-tab="paket"><i class="bi bi-backpack"></i><span>Paket</span></a>
+    <a href="#kontak" class="fab" data-tab="kontak" aria-label="Pesan perjalanan"><i class="bi bi-calendar-plus"></i><span>Pesan</span></a>
+    <a href="#fasilitas" data-tab="fasilitas"><i class="bi bi-stars"></i><span>Fasilitas</span></a>
+    <a href="#galeri" data-tab="galeri"><i class="bi bi-images"></i><span>Galeri</span></a>
+  </nav>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Lihat dokumentasi">
+    <button class="lb-close" id="lbClose" type="button" aria-label="Tutup"><i class="bi bi-x-lg"></i></button>
+    <div id="lbBody"></div>
+  </dialog>
+</div>
+<script src="js/app.js" defer></script>
+</body>
+</html>

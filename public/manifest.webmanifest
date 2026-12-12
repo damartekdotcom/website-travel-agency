@@ -1,0 +1,9 @@
+{
+  "name": "Nama Travel",
+  "short_name": "Nama Travel",
+  "start_url": "/#beranda",
+  "display": "standalone",
+  "background_color": "#f3f7f6",
+  "theme_color": "#0b6e74",
+  "icons": [{ "src": "img/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
